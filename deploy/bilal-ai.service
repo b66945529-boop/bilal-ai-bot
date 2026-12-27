@@ -1,0 +1,15 @@
+[Unit]
+Description=BILAL AI Telegram Bot + Admin Panel
+After=network.target postgresql.service
+
+[Service]
+Type=simple
+User=bilal
+WorkingDirectory=/opt/bilal-ai
+EnvironmentFile=/opt/bilal-ai/.env
+ExecStart=/opt/bilal-ai/.venv/bin/uvicorn app.main:app --host 0.0.0.0 --port 8000
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

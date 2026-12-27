@@ -1,0 +1,155 @@
+{
+ "source": {
+  "url": "https://bilal-al-harbawi-sj.app.pally.site",
+  "title": "KRADLEX — Digital Innovation Agency",
+  "owner": "بلال علي الكاتب — BILAL ALI AL-KATIB",
+  "contact": "@Dejtalf",
+  "telegram": "https://t.me/Dejtalf",
+  "slogan": "BEYOND DIGITAL. BEYOND LIMITS.",
+  "currency": "IQD",
+  "year": 2026
+ },
+ "categories": [
+  {
+   "k": "prog",
+   "ar": "البرمجة والتطوير",
+   "en": "Programming & Development",
+   "aboutAr": "أبني الموقع أو النظام من الصفر بتصميم خاص وكود منظّم، وأسلّمه جاهزًا للتشغيل مع شرح مختصر لطريقة الاستخدام.",
+   "aboutEn": "I build the site or system from scratch with a custom design and organised code, delivered ready to run with a short note on how to use it.",
+   "sort": 1
+  },
+  {
+   "k": "ai",
+   "ar": "الذكاء الاصطناعي",
+   "en": "Artificial Intelligence",
+   "aboutAr": "أوظّف أدوات الذكاء الاصطناعي في إنتاج الفيديو والإعلان وكتابة البرومبتات وتطوير الأفكار بدل الاستخدام العشوائي.",
+   "aboutEn": "I put AI tools to work producing video, writing prompts, making ads and developing ideas instead of using them at random.",
+   "sort": 2
+  },
+  {
+   "k": "video",
+   "ar": "المونتاج والإنتاج المرئي",
+   "en": "Video Editing & Production",
+   "aboutAr": "مونتاج يخدم الفكرة: إيقاع واضح، وصورة نظيفة، وصوت مفهوم، ومؤثرات وانتقالات بمقدارها.",
+   "aboutEn": "Editing that serves the idea: clear pacing, a clean picture, intelligible sound, and effects and transitions in the right measure.",
+   "sort": 3
+  },
+  {
+   "k": "design",
+   "ar": "التصميم والهوية البصرية",
+   "en": "Graphic Design & Branding",
+   "aboutAr": "تصميم يحمل هوية واحدة: شعار وألوان وخطوط تتكرر بثبات على كل منصّة ومطبوع.",
+   "aboutEn": "Design that carries one identity: a logo, colours and type repeated consistently across every platform and printed item.",
+   "sort": 4
+  },
+  {
+   "k": "edu",
+   "ar": "الخدمات التعليمية",
+   "en": "Educational Services",
+   "aboutAr": "ملازم وجداول ولنصّات ونماذج مدرسية بتنسيق واضح يسهّل العنl اللدلل المدرسة.",
+   "aboutEn": "Booklets, schedules, platforms and school forms in a clear format that makes work inside the school easier.",
+   "sort": 5
+  },
+  {
+   "k": "tech",
+   "ar": "الخدمات الرقمية والتقنية",
+   "en": "Digital & Technical Services",
+   "aboutAr": "خدمات رقمية وتقنية عملية تُنجز بسرعة وتُٳلَّم جاهزة للاستخدام.",
+   "aboutEn": "Practical digital and technical services delivered quickly and ready to use.",
+   "sort": 6
+  }
+ ],
+ "services": [
+  {
+   "slug": "svc-01",
+   "category": "prog",
+   "name_ar": "تصميم وتطوير المواقع الإلكترونية",
+   "name_en": "Website Design & Development",
+   "desc_ar": "موقع كامل يُبنى من الصفر بتصميم خاص وكود منظّم يعمل على الهاتف والحاسوب.",
+   "desc_en": "A complete site built from scratch with a custom design and organised code that runs on phones and computers.",
+   "keywords": "مولظ إلكتروني تجٍميم تطوير ويب website design development",
+   "package_key": null,
+   "price_min": null,
+   "price_max": null,
+   "active": true,
+   "sort": 1
+  },
+  {
+   "slug": "svc-02",
+   "category": "prog",
+   "name_ar": "إنشاء صفحات الهبوط",
+   "name_en": "Landing Pages",
+   "desc_ar": "صفحة واحدة موجّهة تعرّف بالخدمة وتقود الزائر إلى خطوة تواصل واضحة.",
+   "desc_en": "A single focused page that presents the service and leads the visitor to one clear contact step.",
+   "keywords": "صفحة هبوط لاندنج landing page",
+   "package_key": null,
+   "price_min": null,
+   "price_max": null,
+   "active": true,
+   "sort": 2
+  },
+  {
+   "slug": "svc-03",
+   "category": "prog",
+   "name_ar": "تطوير واجهات المستخدم",
+   "name_en": "UI Development",
+   "desc_ar": "تحويل التصميم الجاهز إلى واجهة تفاعلية متجاوبة تعمل بسلاسة.",
+   "desc_en": "Turning a finished design into an interactive responsive interface that behaves smoothly.",
+   "keywords": "واجهة مستخدم واجهة أمامية ui frontend interface",
+   "package_key": null,
+   "price_min": null,
+   "price_max": null,
+   "active": true,
+   "sort": 3
+  },
+  {
+   "slug": "svc-04",
+   "category": "prog",
+   "name_ar": "برمجة الأنظمة الإدارية",
+   "name_en": "Management Systems",
+   "desc_ar": "نظام لإدارة البيانات والمستخدمين والصلاحيات وتنظيم العمل اليومي.",
+   "desc_en": "A system that manages records, users and permissions and organises daily work.",
+   "keywords": "نظام إداري لوحة تحكم إداردة management system admin",
+   "package_key": null,
+   "price_min": null,
+   "price_max": null,
+   "active": true,
+   "sort": 4
+  },
+  {
+   "slug": "svc-05",
+   "category": "prog",
+   "name_ar": "إ�Fشاء أددوات وتطبيقات الويwب",
+   "name_en": "Web Tools & Apps",
+   "desc_ar": "أداة ويب تأدر مهمة م�حددة للزائر أو للفريق بدل العمل اليدنا المتكرّر.",
+   "desc_en": "A web tool that does one specific job for visitors or a team instead of repeated manual work.",
+   "keywords": "أداة ويب تسيص تسيص web tool app",
+   "package_key": null,
+   "price_min": null,
+   "price_max": null,
+   "active": true,
+   "sort": 5
+  },
+  {
+   "slug": "svc-06",
+   "category": "prog",
+   "name_ar": "أنظمة الدضور والمتابعة",
+   "name_en": "Attendance & Tracking Systems",
+   "desc_ar": "نظام لتسجيل الحضور والانصراف ومتابعة السجلات وتقاريرها.",
+   "desc_en": "A system to record attendance and check-in, follow the records and report on them.",
+   "keywords": "حضور انصراف متابعة تسجيل الحضور attendance tracking",
+   "package_key": null,
+   "price_min": null,
+   "price_max": null,
+   "active": true,
+   "sort": 6
+  },
+  {
+   "slug": "svc-07",
+   "category": "prog",
+   "name_ar": "تطوير الحلول الرقمية المخصصة",
+   "name_en": "Custom Digital Solutions",
+   "desc_ar": "حل رقمية يُبنى على قياس طلبك، من الفكرة الأولى إلى أداة تنفبيؠ أصليا،.",
+   "desc_en": "A tailored digital solution built to your request, from the first idea to a working tool.",
+   "keywords": "حلول رقمية ميصو�ة تخص�f,ش custom digital solutions",
+   "package_key": null

@@ -1,0 +1,18 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: bilal_ai
+      POSTGRES_USER: bilal
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-bilal}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck: {test: ["CMD-SHELL", "pg_isready -U bilal"], interval: 5s, timeout: 3s, retries: 10}
+  app:
+    build: .
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://bilal:${POSTGRES_PASSWORD:-bilal}@db:5432/bilal_ai
+    ports: ["8000:8000"]
+    depends_on: {db: {condition: service_healthy}}
+    restart: unless-stopped
+volumes: {pgdata: {}}

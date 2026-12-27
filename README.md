@@ -56,7 +56,7 @@ export WEBHOOK_BASE_URL=https://your-domain.example  WEBHOOK_SECRET=long-random-
 uvicorn app.main:app --host 0.0.0.0 --port 8000
 ```
 
-- `WEBHOOK_BASE_URL` فارغ → تشغيل Long Polling.
+- `WEBHOOK_BASE_URL` فارغ ⇒ تشغيل Long Polling.
 - عنوان Webhook النهائي: `https://your-domain.example/webhook` ويُضبط تلقائياً عند الإقلاع.
 - `/api/catalog` هو المصدر الموحّد للأسعار والخدمات، ويستخدمه البوت والموقع ولوحة الإدارة.
 - المزامنة الدورية من الموقع كل `SITE_SYNC_INTERVAL_MINUTES` دقيقة (30 افتراضياً).

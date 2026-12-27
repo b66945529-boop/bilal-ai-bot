@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block content %}
+<h2>❓ الأسئلة الشائعة</h2>
+<div class="card" style="margin-bottom:16px"><form method="post" action="/admin/faqs/add">
+<input name="q_ar" placeholder="السؤال" required style="margin-bottom:8px">
+<textarea name="a_ar" placeholder="الجواب" required rows="2" style="margin-bottom:8px"></textarea>
+<button>➕ إضافة سؤال</button></form></div>
+{% for f in faqs %}<div class="card"><b>{{ f.q_ar }}</b><p class="muted">{{ f.a_ar }}</p>
+<form method="post" action="/admin/faqs/{{ f.id }}/delete"><button class="bad">حذف</button></form></div>{% endfor %}{% endblock %}

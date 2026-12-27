@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% block content %}
+<h2>🛠️ إدارة الخدمات ({{ services|length }})</h2>
+<div class="card" style="margin-bottom:16px"><form method="post" action="/admin/services/add" class="grid2">
+<input name="name_ar" placeholder="اسم الخدمة بالعربية" required><input name="name_en" placeholder="English name">
+<input name="category" placeholder="القسم (prog/ai/video/design/edu/tech)" value="tech">
+<input name="desc_ar" placeholder="الوصف"><button>➕ إضافة خدمة</button></form></div>
+<table><tr><th>#</th><th>الاسم</th><th>القسم</th><th>الوصف</th><th>الحالة</th><th></th></tr>
+{% for s in services %}<tr><td>{{ s.id }}</td><td>{{ s.name_ar }}<br><span class="muted">{{ s.name_en }}</span></td><td>{{ s.category }}</td>
+<td class="muted">{{ s.desc_ar or '' }}</td><td><span class="badge {{ 'b-accepted' if s.active else 'b-rejected' }}">{{ 'مفعّلة' if s.active else 'معطّلة' }}</span></td>
+<td class="row"><form method="post" action="/admin/services/{{ s.id }}/toggle"><button class="ghost">تبديل</button></form>
+<form method="post" action="/admin/services/{{ s.id }}/delete"><button class="bad">حذف</button></form></td></tr>{% endfor %}</table>{% endblock %}

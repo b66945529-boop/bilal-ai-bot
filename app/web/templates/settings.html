@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block content %}
+<h2>⚙️ إعدادات البوت</h2>
+<form method="post" action="/admin/settings" class="card" style="max-width:760px">
+<label>رسالة الترحيب</label><textarea name="welcome" rows="6">{{ vals.welcome }}</textarea>
+<label style="display:block;margin-top:12px">معلومات عن بلال</label><textarea name="about" rows="4">{{ vals.about }}</textarea>
+<label style="display:block;margin-top:12px"><input type="checkbox" name="save_history" style="width:auto" {{ 'checked' if vals.save_history != 'false' }}> حفظ سجل الرسائل (المحادثات)</label>
+<button style="margin-top:14px">💾 حفظ الإعدادات</button></form>
+<p class="muted">مصدر البيانات الموحّد: <a href="/api/catalog" target="_blank">/api/catalog</a> — تستخدمه لوحة الإدارة والبوت والموقع.</p>{% endblock %}

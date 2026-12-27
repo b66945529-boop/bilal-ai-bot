@@ -1,0 +1,14 @@
+{% extends "base.html" %}{% block content %}
+<h2>💰 إدارة الأسعار</h2>
+<table><tr><th>#</th><th>الاسم عربي</th><th>الاسم إنجليزي</th><th>من</th><th>إلى</th><th>مفعّل</th><th></th></tr>
+{% for p in packages %}<tr><form method="post" action="/admin/prices/{{ p.id }}">
+<td>{{ p.id }}<input type="hidden" name="key" value="{{ p.key }}"></td>
+<td><input name="name_ar" value="{{ p.name_ar }}"></td><td><input name="name_en" value="{{ p.name_en }}"></td>
+<td><input name="price_min" type="number" value="{{ p.price_min }}"></td><td><input name="price_max" type="number" value="{{ p.price_max }}"></td>
+<td><input type="checkbox" name="active" style="width:auto" {{ 'checked' if p.active }}></td>
+<td><button>حفظ</button></td></form></tr>{% endfor %}</table>
+<div class="card" style="margin-top:16px"><h3 style="margin-top:0">➕ إضافة باقة</h3>
+<form method="post" action="/admin/prices/add" class="grid2">
+<input name="key" placeholder="key" required><input name="name_ar" placeholder="الاسم عربي" required>
+<input name="name_en" placeholder="English"><input name="price_min" type="number" placeholder="من">
+<input name="price_max" type="number" placeholder="إلى"><button>إضافة</button></form></div>{% endblock %}

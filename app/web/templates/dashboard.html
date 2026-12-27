@@ -1,0 +1,23 @@
+{% extends "base.html" %}{% block content %}
+<div class="row" style="justify-content:space-between">
+<h2 style="margin:0">📊 نظرة عامة</h2>
+<form method="post" action="/admin/bot/toggle" class="form-inline">
+<span class="badge {{ 'b-accepted' if bot_enabled else 'b-rejected' }}">البوت: {{ 'مفعّل' if bot_enabled else 'معطّل' }}</span>
+<button class="ghost">{{ 'تعطيل' if bot_enabled else 'تفعيل' }}</button></form>
+<form method="post" action="/admin/sync"><button class="ghost">🔄 مزامنة الموقع</button></form></div>
+<div class="cards">
+<div class="card"><div class="num">{{ users }}</div><div class="lbl">إجمالي المستخدمين</div></div>
+<div class="card"><div class="num">{{ convs }}</div><div class="lbl">المحادثات النشطة</div></div>
+<div class="card"><div class="num">{{ stats.new }}</div><div class="lbl">طلبات جديدة</div></div>
+<div class="card"><div class="num">{{ stats.accepted }}</div><div class="lbl">طلبات مقبولة</div></div>
+<div class="card"><div class="num">{{ stats.rejected }}</div><div class="lbl">طلبات مرفوضة</div></div>
+<div class="card"><div class="num">{{ stats.reviewing }}</div><div class="lbl">قيد المراجعة</div></div>
+</div>
+<div class="section">🔝 أكثر الخدمات طلباً</div>
+<div class="card">{% if stats.top_services %}<ul style="margin:0;padding-right:20px">{% for n,c in stats.top_services %}<li>{{ n }} — {{ c }}</li>{% endfor %}</ul>{% else %}<span class="muted">لا توجد طلبات بعد</span>{% endif %}</div>
+<div class="section">📩 أحدث الطلبات</div>
+<table><tr><th>#</th><th>العميل</th><th>الخدمة</th><th>الحالة</th><th>التاريخ</th></tr>
+{% for o in recent %}<tr><td>{{ o.id }}</td><td>{{ o.customer_name }}</td><td>{{ o.service_name or '—' }}</td>
+<td><span class="badge b-{{ o.status }}">{{ status_labels.get(o.status,o.status) }}</span></td><td class="muted">{{ o.created_at.strftime('%Y-%m-%d %H:%M') }}</td></tr>
+{% else %}<tr><td colspan="5" class="muted">لا توجد طلبات</td></tr>{% endfor %}</table>
+{% endblock %}

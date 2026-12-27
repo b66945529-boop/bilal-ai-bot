@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block title %}تسجيل الدخول — BILAL AI{% endblock %}
+{% block content %}
+<div class="card" style="max-width:420px;margin:60px auto">
+<h2 style="margin-top:0">🔐 تسجيل الدخول</h2>
+{% if error %}<p style="color:var(--bad)">{{ error }}</p>{% endif %}
+<form method="post" action="/admin/login">
+<p><label>اسم المستخدم</label><input name="username" required autocomplete="username"></p>
+<p><label>كلمة المرور</label><input name="password" type="password" required autocomplete="current-password"></p>
+<button style="width:100%">دخول</button></form></div>{% endblock %}
